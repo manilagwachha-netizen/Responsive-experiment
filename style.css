@@ -358,12 +358,10 @@
 
 #md1{
     flex: 1;
-    border: 1px solid black;
     display: flex;
 }
 #md2{
     flex: 6;
-    border: 1px solid black;
     display: flex;
     flex-direction: column;
     gap: 20px;
@@ -371,7 +369,6 @@
 }
 #mmd1{
     flex:4;
-    border: 1px solid black;
     display: flex;
     justify-content: start;
     align-items: center;
@@ -380,7 +377,6 @@
 }
 #mmd2{
     flex: 2;
-    border: 1px solid black;
     display: flex;
     justify-content: end;
     align-items: center;
@@ -389,7 +385,6 @@
 }
 #mmd3{
     flex:0.5;
-    border: 1px solid black;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -405,16 +400,32 @@
 }
 #mdd1{
     flex: 1;
-    border: 1px solid black;
     display: flex;
     gap: 20px;
 }
 
 #all{
     flex: 1;
+    box-shadow: 0 0 10px gray;
+    display: flex;
+    flex-direction: column;
+    padding: 20px 40px;
+}
+#all1{
+    flex: 3.5;
+    border:1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#all2{
+    flex: 2;
     border: 1px solid black;
 }
-
+#all3{
+    flex: 1;
+    border: 1px solid black;
+}
 @media(min-width:846px){
     #m2{
         padding:0px 300px;
